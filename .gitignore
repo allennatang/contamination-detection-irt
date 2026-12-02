@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Locally generated model checkpoints and run logs.
+outputs/
+logs/
+
+# Keep the recorded results and split manifests in version control.
